@@ -1,5 +1,6 @@
-📊 Solar Sales Data Analysis Dashboard (Power BI)
-📌 Project Overview
+# 📊 Solar Sales Data Analysis Dashboard (Power BI)
+
+## 📌 Project Overview
 
 This project demonstrates an end-to-end Business Intelligence solution developed using Power BI on a raw solar sales dataset.
 
@@ -7,132 +8,105 @@ The dataset was provided in an unstructured format and required comprehensive da
 
 The objective was to convert operational sales data into structured, actionable insights that support performance monitoring and data-driven decision-making.
 
-🎯 Business Objectives
+---
 
-The dashboard was designed to:
+## 🎯 Business Objectives
 
-Monitor total sales orders
+- Monitor total sales orders
+- Track Closed, Cancelled, and Pending order status
+- Analyze monthly sales trends
+- Evaluate Sales Manager performance
+- Improve operational visibility through structured reporting
 
-Track Closed, Cancelled, and Pending order status
+---
 
-Analyze monthly sales trends
+## 📂 Dataset Details
 
-Evaluate Sales Manager performance
-
-Improve operational visibility through structured reporting
-
-📂 Dataset Details
-
-Source: Raw solar sales dataset
-
-Format: Excel-based operational data
-
-Fields included:
-
-Customer Name
-
-Sales Manager
-
-Order Status
-
-Order Month
-
-Operations Remarks
+- Source: Raw solar sales dataset
+- Format: Excel-based operational data
+- Fields included:
+  - Customer Name
+  - Sales Manager
+  - Order Status
+  - Order Month
+  - Operations Remarks
 
 The dataset contained blank values and required preprocessing before meaningful analysis.
 
-🧹 Data Cleaning & Preparation
+---
 
-The following steps were performed:
+## 🧹 Data Cleaning & Preparation
 
-Removed blank and null records
+- Removed blank and null records
+- Standardized categorical values (Sales Manager, Order Status)
+- Converted date fields into structured month format
+- Created calculated columns and DAX measures
+- Built proper data model relationships
+- Ensured consistency for accurate KPI reporting
 
-Standardized categorical values (Sales Manager, Order Status)
+---
 
-Converted date fields into structured month format
+## 🛠 Tools & Technologies Used
 
-Created calculated columns and DAX measures
+- Power BI Desktop
+- DAX (Data Analysis Expressions)
+- Data Modeling
+- Data Transformation
+- Business Intelligence Reporting
 
-Built proper data model relationships
+---
 
-Ensured consistency for accurate KPI reporting
+## 📊 Dashboard Components
 
-🛠 Tools & Technologies Used
+### KPI Section
+- Total Orders
+- Closed Orders
+- Cancelled Orders
+- Pending Orders
 
-Power BI Desktop
+### Trend Analysis
+- Total Orders by Month
+- Closed vs Cancelled vs Pending Orders by Month
 
-DAX (Data Analysis Expressions)
+### Performance Analysis
+- Sales Manager-wise Order Count
+- Comparative performance tracking
 
-Data Modeling
+### Interactive Features
+- Sales Manager slicer
+- Month filter
+- Dynamic KPI updates
 
-Data Transformation
+---
 
-Business Intelligence Reporting
+## 📈 Key Insights Generated
 
-📊 Dashboard Components
-KPI Section
+- Identified peak and low-performing sales months
+- Compared efficiency across Sales Managers
+- Analyzed cancellation and pending trends
+- Highlighted operational performance patterns
 
-Total Orders
+---
 
-Closed Orders
+## 🚀 Project Workflow
 
-Cancelled Orders
+Raw Dataset → Data Cleaning → Data Modeling → DAX Calculations → Dashboard Design → Insight Generation
 
-Pending Orders
+---
 
-Trend Analysis
-
-Total Orders by Month
-
-Closed vs Cancelled vs Pending Orders by Month
-
-Performance Analysis
-
-Sales Manager-wise Order Count
-
-Comparative performance tracking
-
-Interactive Features
-
-Sales Manager slicer
-
-Month filter
-
-Dynamic KPI updates
-
-📈 Key Insights Generated
-
-Identified peak and low-performing sales months
-
-Compared efficiency across Sales Managers
-
-Analyzed cancellation and pending trends
-
-Highlighted operational performance patterns
-
-🚀 Project Workflow
-
-Raw Dataset
-→ Data Cleaning
-→ Data Modeling
-→ DAX Calculations
-→ Dashboard Design
-→ Insight Generation
-
-💼 Business Value
+## 💼 Business Value
 
 This project demonstrates the ability to:
 
-Work with raw, unstructured datasets
+- Work with raw, unstructured datasets
+- Perform structured data analysis
+- Develop interactive dashboards
+- Deliver business-ready insights for decision-making
 
-Perform structured data analysis
+---
 
-Develop interactive dashboards
+## 👩‍💻 Author
 
-Deliver business-ready insights for decision-making
-
-👩‍💻 Author
-
-Vedanshree Sahare
-B.Tech Data Science
+Vedanshree Sahare  
+B.Tech Data Science  
 Aspiring Data Analyst | Business Intelligence Enthusiast
